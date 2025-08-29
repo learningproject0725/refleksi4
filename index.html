@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <title>Refleksi 4 - Pemangkasan & Penataan</title>
+  <title>Refleksi 4 - Pemangkasan Graduasi</title>
   <style>
     body {
       font-family: sans-serif;
@@ -25,9 +25,9 @@
 <body>
   <h3>Refleksi 4</h3>
   <p>
-    Menguraikan teknik dan prosedur penataan pada desain pemangkasan rambut solid (blunt cut),
-    graduasi (bertumpuk), serta layering (berlapis). Ukurlah kemampuan pemahaman Anda terhadap
-    penyajian materi pengetahuan pada pembelajaran 4, dengan mengisi tabel kuisioner berikut ini.
+    Menguraikan teknik dan prosedur penataan pada desain pemangkasan rambut <b>Graduasi</b>.  
+    Ukurlah kemampuan pemahaman Anda terhadap penyajian materi pengetahuan pada pembelajaran 4,  
+    dengan mengisi tabel kuisioner berikut ini.
   </p>
 
   <table>
@@ -45,21 +45,33 @@
     <tbody>
       <tr>
         <td>1</td>
-        <td>Saya dapat melakukan penataan pada desain pemangkasan rambut solid (blunt cut)</td>
+        <td>Saya dapat menganalisis konsep pemangkasan rambut dasar dan penataan (teknik graduasi)</td>
         <td><input type="checkbox" id="r4-q1-yes"></td>
         <td><input type="checkbox" id="r4-q1-no"></td>
       </tr>
       <tr>
         <td>2</td>
-        <td>Saya dapat melakukan penataan pada desain pemangkasan rambut graduasi (bertumpuk)</td>
+        <td>Saya dapat menganalisis jenis-jenis pemangkasan rambut dasar (teknik graduasi)</td>
         <td><input type="checkbox" id="r4-q2-yes"></td>
         <td><input type="checkbox" id="r4-q2-no"></td>
       </tr>
       <tr>
         <td>3</td>
-        <td>Saya dapat melakukan penataan pada desain pemangkasan rambut layering (berlapis)</td>
+        <td>Saya dapat menerapkan prosedur pemangkasan rambut dasar (teknik graduasi)</td>
         <td><input type="checkbox" id="r4-q3-yes"></td>
         <td><input type="checkbox" id="r4-q3-no"></td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Saya dapat menerapkan penampilan secara keseluruhan (total look)</td>
+        <td><input type="checkbox" id="r4-q4-yes"></td>
+        <td><input type="checkbox" id="r4-q4-no"></td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Saya dapat mengakhiri pemangkasan rambut dasar (teknik graduasi)</td>
+        <td><input type="checkbox" id="r4-q5-yes"></td>
+        <td><input type="checkbox" id="r4-q5-no"></td>
       </tr>
     </tbody>
   </table>
@@ -68,8 +80,13 @@
   <button onclick="exportToDoc()">Download ke Word</button>
 
   <script>
-    // daftar id untuk Refleksi 4
-    const ids = ['r4-q1-yes','r4-q1-no','r4-q2-yes','r4-q2-no','r4-q3-yes','r4-q3-no'];
+    const ids = [
+      'r4-q1-yes','r4-q1-no',
+      'r4-q2-yes','r4-q2-no',
+      'r4-q3-yes','r4-q3-no',
+      'r4-q4-yes','r4-q4-no',
+      'r4-q5-yes','r4-q5-no'
+    ];
 
     window.onload = () => {
       ids.forEach(id => {
@@ -98,21 +115,33 @@
           <tr><th>Ya</th><th>Tidak</th></tr>
           <tr>
             <td>1</td>
-            <td>Saya dapat melakukan penataan pada desain pemangkasan rambut solid (blunt cut)</td>
+            <td>Saya dapat menganalisis konsep pemangkasan rambut dasar dan penataan (teknik graduasi)</td>
             <td>${document.getElementById('r4-q1-yes').checked ? '✓' : ''}</td>
             <td>${document.getElementById('r4-q1-no').checked ? '✓' : ''}</td>
           </tr>
           <tr>
             <td>2</td>
-            <td>Saya dapat melakukan penataan pada desain pemangkasan rambut graduasi (bertumpuk)</td>
+            <td>Saya dapat menganalisis jenis-jenis pemangkasan rambut dasar (teknik graduasi)</td>
             <td>${document.getElementById('r4-q2-yes').checked ? '✓' : ''}</td>
             <td>${document.getElementById('r4-q2-no').checked ? '✓' : ''}</td>
           </tr>
           <tr>
             <td>3</td>
-            <td>Saya dapat melakukan penataan pada desain pemangkasan rambut layering (berlapis)</td>
+            <td>Saya dapat menerapkan prosedur pemangkasan rambut dasar (teknik graduasi)</td>
             <td>${document.getElementById('r4-q3-yes').checked ? '✓' : ''}</td>
             <td>${document.getElementById('r4-q3-no').checked ? '✓' : ''}</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Saya dapat menerapkan penampilan secara keseluruhan (total look)</td>
+            <td>${document.getElementById('r4-q4-yes').checked ? '✓' : ''}</td>
+            <td>${document.getElementById('r4-q4-no').checked ? '✓' : ''}</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Saya dapat mengakhiri pemangkasan rambut dasar (teknik graduasi)</td>
+            <td>${document.getElementById('r4-q5-yes').checked ? '✓' : ''}</td>
+            <td>${document.getElementById('r4-q5-no').checked ? '✓' : ''}</td>
           </tr>
         </table></body></html>`;
 
@@ -120,7 +149,7 @@
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = 'Refleksi_4_Pemangkasan.doc';
+      link.download = 'Refleksi_4_Graduasi.doc';
       link.click();
     }
   </script>
